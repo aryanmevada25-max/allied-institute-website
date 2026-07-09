@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background: #050505;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(217, 170, 63, 0.12), transparent 32rem),
+    linear-gradient(180deg, #050505 0%, #0e0e0f 48%, #050505 100%);
+}
+
+::selection {
+  background: #d9aa3f;
+  color: #050505;
+}
+
+@layer components {
+  .nav-link {
+    @apply text-sm font-medium text-white/70 transition hover:text-allied-lightGold;
+  }
+
+  .eyebrow {
+    @apply text-xs font-extrabold uppercase tracking-[0.28em] text-allied-lightGold;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-allied-gold px-6 py-3.5 text-sm font-extrabold text-black shadow-gold transition hover:-translate-y-0.5 hover:bg-allied-lightGold;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-white/20 px-6 py-3.5 text-sm font-bold text-white/80 transition hover:border-allied-gold/70 hover:text-allied-lightGold;
+  }
+
+  .stat-tile {
+    @apply rounded-2xl border border-white/10 bg-white/[0.055] p-4 backdrop-blur;
+  }
+
+  .stat-tile strong {
+    @apply block text-2xl font-extrabold text-allied-lightGold;
+  }
+
+  .stat-tile span {
+    @apply mt-1 block text-xs leading-5 text-white/60;
+  }
+
+  .hero-panel {
+    @apply rounded-[2rem] border border-allied-gold/30 bg-black/60 p-6 shadow-gold backdrop-blur-xl md:p-8;
+  }
+
+  .course-card,
+  .feature-card,
+  .testimonial-card,
+  .branch-card {
+    @apply animate-reveal rounded-[1.5rem] border border-white/10 bg-white/[0.045] p-6 transition duration-300 hover:-translate-y-2 hover:border-allied-gold/40 hover:bg-white/[0.07];
+  }
+
+  .course-card {
+    @apply min-h-[360px];
+  }
+
+  .result-box {
+    @apply rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-8;
+  }
+
+  .result-box strong {
+    @apply block text-5xl font-extrabold text-allied-lightGold;
+  }
+
+  .result-box span {
+    @apply mt-3 block text-white/60;
+  }
+
+  .gallery-frame {
+    @apply flex min-h-80 items-center justify-center overflow-hidden rounded-[1.5rem] border border-white/10 bg-black/60 md:min-h-96;
+  }
+
+  .contact-form {
+    @apply rounded-[2rem] border border-allied-gold/20 bg-white/[0.055] p-6 shadow-gold md:p-8;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    @apply w-full rounded-xl border border-white/10 bg-black/40 px-4 py-3 text-white outline-none transition placeholder:text-white/40 focus:border-allied-gold/70;
+  }
+
+  .contact-form textarea {
+    @apply mt-4 resize-none;
+  }
+}
+
+.gold-orb {
+  position: absolute;
+  width: 18rem;
+  height: 18rem;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(247, 215, 127, 0.26), rgba(217, 170, 63, 0.05) 48%, transparent 70%);
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.animation-delay {
+  animation-delay: 1.8s;
+}
